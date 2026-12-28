@@ -1,3 +1,3 @@
-# ML cheatsheet
+# ML notes
 
-Just a bunch of notes (cheatsheets) I created during my preparation for ML Engineering interviews 🫠
+A bunch of ML notes created during interviews preparation 🫠

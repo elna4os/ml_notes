@@ -11,3 +11,5 @@ $$\min_G \max_D L(D, G) = \mathbb{E}_{x \sim p_{r}(x)} [\log D(x)] + \mathbb{E}_
   - **Unstable convergence**: concurrent gradient updates make it hard to achieve Nash equilibrium
   - **Vanishing gradients**: a near-perfect discriminator provides zero gradient to update the generator (due to disjoint low-dimensional supports)
   - **Mode collapse**: the generator gets stuck producing a narrow variety of identical outputs
+
+[Explanation](https://lilianweng.github.io/posts/2017-08-20-gan/)
