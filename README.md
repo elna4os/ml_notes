@@ -1,3 +1,3 @@
 # ML notes
 
-A bunch of ML notes created during interviews preparation 🫠
+A bunch of cheatsheets created during ML interview preparation 🫠
